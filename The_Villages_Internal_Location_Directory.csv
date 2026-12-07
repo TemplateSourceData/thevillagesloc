@@ -1,13 +1,12 @@
-Location,Address,City,State,ZIP,Office Phone,Fax,URL,DepartmentFrame
-Residential Construction,7478 Dodson Drive,Middleton,FL,34762,352-753-6777,,TheVillages.com,1Line
-Administration,7580 Middleton Drive,Middleton,FL,32162,,,TheVillages.com,1Line
-Accounting & Finance,3571 Kiessel Road,The Villages,FL,32163,,,TheVillages.com,1Line
-Commercial Purchasing,,,,,,,TheVillages.com,1Line
-Guest Services,,,,,,,TheVillages.com,1Line
-Home Design,,,,,,,TheVillages.com,1Line
-Street of Dreams,,,,,,,TheVillages.com,1Line
-Community Resource Center,,,,,,,TheVillages.com,2Line
-Home Warranty,7478 Dodson Drive,Middleton,FL,34762,,,TheVillages.com,1Line
-Human Resources,7580 Middleton Drive,Middleton,FL,34762,,,TheVillages.com,1Line
-Commercial Property Management,7580 Middleton Drive,Middleton,FL,34762,,,TheVillagesCommercialProperty.com,2Line
-Commercial Property Leasing,7580 Middleton Drive,Middleton,FL,34762,,,TheVillagesCommercialProperty.com,2Line
+Location,Address,City,State,ZIP,Office Phone,Office Phone2,Office Phone3,Fax,URL,DepartmentFrame
+Residential Construction,7478 Dodson Drive,Middleton,FL,34762,352-753-6777,352-753-6731,352-753-6686,,TheVillages.com,1Line
+Administration,7580 Middleton Drive,Middleton,FL,34762,,,,,TheVillages.com,1Line
+Accounting & Finance,7581 Middleton Drive,Middleton,FL,34762,352-775-7089,,,,TheVillages.com,1Line
+Street of Dreams,,,,,,,,,TheVillages.com,1Line
+Community Resource Center,6980 Central Lake Drive ,The Villages,FL,34762,352-753-6767,352-753-2270,,,TheVillages.com,2Line
+Home Warranty,7478 Dodson Drive,Middleton,FL,34762,352-753-6222,,,,TheVillagesHomeWarranty.com,1Line
+Human Resources,7580 Middleton Drive,Middleton,FL,34762,352-750-5157,,,352-753-5664,TheVillages.com,1Line
+Commercial Property Management,7580 Middleton Drive,Middleton,FL,34762,352-750-9455,352-259-6882,352-259-6888,352-750-3381,TheVillagesCommercialProperty.com,2Line
+Commercial Property Management,2210 Dr. Randy McDaniel Way,Middleton,FL,34762,352-750-9456,352-259-6882,352-259-6888,352-750-3382,TheVillagesCommercialProperty.com,
+Commercial Property Management,350 Tatonka Terrace,The Villages,FL,32162,352-750-9457,352-259-6882,352-259-6888,352-750-3383,TheVillagesCommercialProperty.com,
+Commercial Property Leasing,7580 Middleton Drive,Middleton,FL,34762,,,,,TheVillagesCommercialProperty.com,2Line
